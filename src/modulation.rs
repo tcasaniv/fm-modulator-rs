@@ -14,6 +14,7 @@ pub enum PreEmphasisMode {
 pub enum FmPreset {
     BroadcastWfm,
     NarrowbandNfm,
+    NarrowbandNfm2k5,
     NoaaApt,
 }
 
@@ -22,6 +23,7 @@ impl FmPreset {
         match self {
             FmPreset::BroadcastWfm => 75_000.0,
             FmPreset::NarrowbandNfm => 5_000.0,
+            FmPreset::NarrowbandNfm2k5 => 2_500.0,
             FmPreset::NoaaApt => 17_000.0,
         }
     }
@@ -30,6 +32,7 @@ impl FmPreset {
         match self {
             FmPreset::BroadcastWfm => PreEmphasisMode::Eu50us,
             FmPreset::NarrowbandNfm => PreEmphasisMode::None,
+            FmPreset::NarrowbandNfm2k5 => PreEmphasisMode::None,
             FmPreset::NoaaApt => PreEmphasisMode::None,
         }
     }
