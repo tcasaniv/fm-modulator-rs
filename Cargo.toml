@@ -2,13 +2,24 @@
 name = "fm-modulator"
 version = "0.1.0"
 edition = "2021"
-authors = ["APT-Tx / SDR Contributors"]
+authors = ["Terry Joel Casani Valencia"]
 description = "High-performance FM modulator in Rust: encode WAV and MP3 audio to baseband I/Q signals for SDR"
 license = "GPL-3.0-or-later"
-repository = "https://github.com/apt-tx/fm-modulator-rs"
+repository = "https://github.com/tcasaniv/fm-modulator-rs"
+homepage = "https://github.com/tcasaniv/fm-modulator-rs"
+documentation = "https://docs.rs/fm-modulator"
 readme = "README.md"
 keywords = ["fm", "modulator", "sdr", "iq", "audio"]
 categories = ["multimedia::encoding", "science"]
+exclude = [
+    "/.github",
+    "/dist",
+    "*.wav",
+    "*.mp3",
+    "*.raw",
+    "*.bin",
+    "*.iq"
+]
 
 [lib]
 name = "fm_modulator"
